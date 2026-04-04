@@ -5,7 +5,7 @@ import {
   HydrationBoundary,
   dehydrate,
 } from "@tanstack/react-query";
-import NotePreviewClient from "./NotePreviewClient";
+import NotePreviewClient from "./NotePreview.client";
 
 interface NotePreviewProps {
   params: Promise<{ id: string }>;
