@@ -7,7 +7,7 @@ import {
 } from "@tanstack/react-query";
 
 interface FilterPageProps {
-  params: Promise<{ slug?: string[] }>;
+  params: Promise<{ slug: string[] }>;
   searchParams: Promise<{ page?: string; search?: string }>;
 }
 
